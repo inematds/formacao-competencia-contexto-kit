@@ -1,0 +1,2 @@
+{"type": "user", "timestamp": "2026-11-01T08:00:00Z", "sessionId": "d9a1e6b8-2c4f-4e7a-b3d5-7f8e9a0b1c04", "cwd": "/home/bia/financas", "message": {"role": "user", "content": "Soma as vendas de outubro."}}
+{"type": "assistant", "timestamp": "2026-11-01T08:02:00Z", "sessionId": "d9a1e6b8-2c4f-4e7a-b3d5-7f8e9a0b1c04", "cwd": "/home/bia/financas", "message": {"role": "assistant", "content": [{"type": "text", "text": "Vendas de outubro: 412 pedidos."}]}}

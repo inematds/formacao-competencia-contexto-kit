@@ -2,7 +2,7 @@
 
 Kit do curso **Contexto: o que o agente lê** (Formação Competência com Agentes · curso 2 de 15, INEMA.CLUB, conteúdo aberto e gratuito).
 
-Um projeto de exemplo (`loja/`, a loja online de uma padaria) que começa com um CLAUDE.md inchado, e as ferramentas para medir e enxugar o que o Claude Code lê. Python 3 puro, sem dependências, sem chave de API. Nada aqui lê ou grava o seu `~/.claude`: tudo fica na pasta do kit.
+Um projeto de exemplo (`loja/`, a loja online de uma padaria) que começa com um CLAUDE.md inchado, e as ferramentas para medir e enxugar o que o Claude Code lê. Python 3 puro (3.8 ou mais novo), sem dependências, sem chave de API. Nada aqui grava no seu `~/.claude`. Só o `garimpo.py` lê de lá (as suas conversas antigas), e só quando você roda sem `--raiz`.
 
 ## Uma tag por aula
 

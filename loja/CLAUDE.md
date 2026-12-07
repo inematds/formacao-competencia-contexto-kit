@@ -16,3 +16,4 @@ Python 3 puro, sem framework e sem dependências. Testes com `unittest`.
 - Testes: `.claude/rules/testes.md`, ao mexer em `tests/`.
 - Documentação: `.claude/rules/docs.md`, ao mexer em `docs/`.
 - Estoque: `.claude/rules/estoque.md`, ao mexer em `app/estoque.py` ou `app/pedidos.py`.
+- Frete: `.claude/rules/frete.md`, ao mexer em `app/frete.py` ou no teste dele.

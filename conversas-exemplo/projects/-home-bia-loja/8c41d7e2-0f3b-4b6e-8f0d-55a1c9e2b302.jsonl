@@ -1,0 +1,2 @@
+{"type": "user", "timestamp": "2026-11-20T09:12:00Z", "sessionId": "8c41d7e2-0f3b-4b6e-8f0d-55a1c9e2b302", "cwd": "/home/bia/loja", "message": {"role": "user", "content": "Cria um teste para a rota de pedido vazio."}}
+{"type": "assistant", "timestamp": "2026-11-20T09:14:30Z", "sessionId": "8c41d7e2-0f3b-4b6e-8f0d-55a1c9e2b302", "cwd": "/home/bia/loja", "message": {"role": "assistant", "content": [{"type": "text", "text": "Criei test_rota_recusa_pedido_vazio em tests/test_pedidos.py. Os testes passam, menos um do frete."}]}}
