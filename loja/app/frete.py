@@ -5,7 +5,7 @@ FRETE_GRATIS_A_PARTIR_DE = 150.0
 
 
 def calcular(subtotal, regiao):
-    if subtotal > FRETE_GRATIS_A_PARTIR_DE:
+    if subtotal >= FRETE_GRATIS_A_PARTIR_DE:
         return 0.0
     if regiao not in TABELA:
         raise ValueError(f"região desconhecida: {regiao}")
