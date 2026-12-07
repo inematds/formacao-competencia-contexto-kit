@@ -17,3 +17,7 @@ Python 3 puro, sem framework e sem dependências. Testes com `unittest`.
 - Documentação: `.claude/rules/docs.md`, ao mexer em `docs/`.
 - Estoque: `.claude/rules/estoque.md`, ao mexer em `app/estoque.py` ou `app/pedidos.py`.
 - Frete: `.claude/rules/frete.md`, ao mexer em `app/frete.py` ou no teste dele.
+
+## Memória
+- O resumo de `.memory/PRIME.md` entra sozinho em toda sessão (hook em `.claude/settings.json`).
+- Ao terminar uma tarefa, atualize `.memory/contexto.md` e a linha "Agora:" do PRIME.md.
